@@ -1,0 +1,5 @@
+{
+  "name": "Vela Scheduling",
+  "description": "A premium scheduling assistant for Vela Salon, managing salon appointments and on-site weddings. Features smart AI booking parsing and conflict detection.",
+  "requestFramePermissions": []
+}
